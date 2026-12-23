@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fitry"
+  short_description: "Create mixed-media documentary videos"
+  default_prompt: "Use $fitry to turn my story into a documentary with real footage, evidence, sketches and animated explainers."
